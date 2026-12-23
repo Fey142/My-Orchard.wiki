@@ -1,32 +1,59 @@
-## My Orchard 0.6.0 for Windows 11
+## My Orchard 0.7.0 for Windows 11
 
 My Orchard is a free, portable journal for home growers. Record what you planted, explore regional cultivars and see when fruit ripens across your orchard. Your journal, photos and reference books work offline without an account.
 
-**[Download the Windows ZIP](https://github.com/Fey142/My-Orchard/releases/download/0.6.0/My-Orchard-0.6.0-Windows.zip)** · [SHA-256 checksum](https://github.com/Fey142/My-Orchard/releases/download/0.6.0/SHA256SUMS.txt) · [Release notes](https://github.com/Fey142/My-Orchard/releases/tag/0.6.0) · [User guide](https://github.com/Fey142/My-Orchard/blob/0.6.0/Instructions.txt)
+**[Download the Windows ZIP](https://github.com/Fey142/My-Orchard/releases/download/0.7.0/My-Orchard-0.7.0-Windows.zip)** · [SHA-256 checksum](https://github.com/Fey142/My-Orchard/releases/download/0.7.0/SHA256SUMS.txt) · [Release notes](https://github.com/Fey142/My-Orchard/releases/tag/0.7.0) · [User guide](https://github.com/Fey142/My-Orchard/blob/0.7.0/Instructions.txt)
 
-[![Beličnik apple in Plants with a planting date, ripening period, location, M9 rootstock and separate cultivar photo](https://raw.githubusercontent.com/Fey142/My-Orchard/c727902e025e9be3c8e779b35bbcc3d191077408/docs/screenshots/tree-details.png)](https://raw.githubusercontent.com/Fey142/My-Orchard/c727902e025e9be3c8e779b35bbcc3d191077408/docs/screenshots/tree-details.png)
+[![Beličnik apple in Plants with a planting date, ripening period, location, M9 rootstock and separate cultivar photo](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/tree-details.png)](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/tree-details.png)
 
-*Plants in 0.6.0. The header illustrates the species. The photograph below the description shows the selected cultivar. Both screenshots on this page use fictional plant records.*
+*Plants in 0.7.0. The header illustrates the species. The photograph below the description shows the selected cultivar. All screenshots use fictional plant records. The version number appears beside My Orchard in the top bar.*
 
-[Getting started](#getting-started) · [Plant cards](#plant-cards) · [Cultivars and rootstocks](#cultivars-and-rootstocks) · [Harvest Overview](#harvest-overview) · [Orchard Map](#orchard-map) · [Reference books](#reference-books) · [Backups and upgrades](#backups-and-upgrades)
+[Getting started](#getting-started) · [Plant cards](#plant-cards) · [Plant archive](#plant-archive) · [Cultivars and rootstocks](#cultivars-and-rootstocks) · [Harvest Overview](#harvest-overview) · [Orchard Map](#orchard-map) · [Reference books](#reference-books) · [Backups and upgrades](#backups-and-upgrades)
+
+**New in 0.7.0** · [Keep a plant’s history after removal](#plant-archive) and [pin a date in any harvest view](#harvest-overview). If you are upgrading from 0.6.0 or earlier, [export a backup first](#backups-and-upgrades).
 
 ## Getting started
 
-1. Download **My-Orchard-0.6.0-Windows.zip** and choose **Extract All**. Use a writable folder on 64-bit Windows 11 with .NET Framework 4.8 or 4.8.1. The executable is unsigned. If you already have a journal, follow [Backups and upgrades](#backups-and-upgrades) first.
+1. Download **My-Orchard-0.7.0-Windows.zip** and choose **Extract All**. Use a writable folder on 64-bit Windows 11 with .NET Framework 4.8 or 4.8.1. The executable is unsigned. If you already have a journal, follow [Backups and upgrades](#backups-and-upgrades) first.
 2. Open **My Orchard.exe**. Keep the **Catalog** and **references** folders beside it.
 3. Open the gear icon for **Settings**. Under **Language**, choose **English**, **Slovenščina** or **Deutsch**. Under **Color Palette**, choose **Daylight Blaze**, **Mossy Midnight** or **Charcoal Grove**. The app remembers both choices.
 4. In **Plants**, click **+ Add plant** beside the plant count. Only **Fruit species** is required. Try **Apple**, then type `Belicnik` in **Variety** and choose **Beličnik**.
 5. Choose **Planned** or **Planted**. Enter as much of the planting date as you know, such as **2023**, **Nov 2023** or **15 Nov 2023**. Click **Save plant**.
 
+If no plants are planned, open **Plants → Planned** and select **Add plants**. The form opens with **Planned** already selected.
+
+[![Add plant with a planned Conference pear](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/add-tree.png)](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/add-tree.png)
+
 ## Plant cards
 
 Select a plant to see its recorded planting date, ripening period, location and rootstock in the header. Empty fields disappear. Click the **pencil beside the species name** to edit the record, then choose **Save changes**.
 
-- **Find a plant.** Search by name or notes. The species filter lists only species in your journal, including planned plants. The plant forms offer the full catalog. **Sort by** remembers your choice of alphabetical order, planting year or ripening time.
+- **Find a plant.** Search by name or notes. The species filter lists active species in **All**, **Planted** and **Planned**. In **Archived**, it lists archived species. Typing in the search box does not shrink the species list. The plant forms offer the full catalog. **Sort by** remembers your choice of alphabetical order, planting year or ripening time.
 - **Edit a description.** In the form, click the **pencil beside Variety details**. Start with the reference summary or your previous text. Click the pencil again to preview your changes, then save. Your description belongs to that plant and keeps its original language. Clear the text and save to restore the catalog summary.
-- **Keep personal photos and notes.** Add your own pictures under **Photos**. To remove one, click its red ×. You have five seconds to click **Undo** and restore it to its original position. **Notes** stays separate from the variety description.
+- **Keep personal photos and notes.** Select **+** beside **Photos** on an active card. The gallery expands when you add a photo. To remove one, click its red ×. You have five seconds to click **Undo** and restore it to its original position. **Notes** stays separate from the variety description.
 
-All 74 species have [AI-generated header illustrations](https://github.com/Fey142/My-Orchard/blob/0.6.0/Catalog/species-photos.tsv). Where available, a separate **Cultivar photo** shows the identified variety. The Beličnik photograph above is from the National Fruit Collection, Brogdale, © Crown copyright, under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/). See the [photo register](https://github.com/Fey142/My-Orchard/blob/0.6.0/Catalog/variety-photos.tsv) for credits and sources.
+All 74 species have [AI-generated header illustrations](https://github.com/Fey142/My-Orchard/blob/0.7.0/Catalog/species-photos.tsv). Where available, a separate **Cultivar photo** shows the identified variety. The Beličnik photograph above is from the National Fruit Collection, Brogdale, © Crown copyright, under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/). See the [photo register](https://github.com/Fey142/My-Orchard/blob/0.7.0/Catalog/variety-photos.tsv) for credits and sources.
+
+## Plant archive
+
+Use the archive when you want to keep the history of a plant that has died, moved away or been dropped from your planting plans.
+
+1. In **Plants**, open the record and select **Archive** in the footer. The button stays visible as you scroll.
+2. Enter a reason in your own words or leave it blank. Select **Archive plant**. The app records the local date automatically and displays it as DD-MM-YYYY.
+3. Choose **Archived** to find the record again. The card keeps the original status, planting date, location, coordinates, ripening period, notes and photos. The reason remains in the language you used.
+
+[![Archived blueberry with date and reason, restore arrows and shredder](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/archived.png)](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/archived.png)
+
+The **All** filter, active counts, Orchard Map and Harvest Overview exclude archived records. A backup includes both active and archived plants.
+
+| To do this | Choose |
+| --- | --- |
+| Return an archived plant to the orchard | **Circular arrows** to restore its previous Planted or Planned status. |
+| Delete an archived record permanently | **Shredder**, then **Confirm deletion** on the same button. |
+| Delete an active record permanently | **Trash** beside Archive or in Edit plant, then **Confirm deletion**. |
+| Cancel a pending deletion | Press **Esc** or click elsewhere. Unsaved edits stay in the form. |
+
+Permanent deletion cannot be undone. If you may want the record later, archive it instead.
 
 ## Cultivars and rootstocks
 
@@ -39,7 +66,7 @@ The catalog covers **74 fruit types** in five groups. Search by part of a name, 
 | You do not know the rootstock | Choose **Unknown** or leave the field blank. |
 | A name is missing from the list | Type it, press **Esc** to keep your text and save the plant. |
 
-The **Rootstock** field is available for **50 fruit types**. The catalog documents **359 species and rootstock combinations**, including propagation options and trial selections. Suggestions depend on the species. Check compatibility with your cultivar before grafting. See the [catalog guide](https://github.com/Fey142/My-Orchard/blob/0.6.0/Catalog/Instructions.txt) and [sources](https://github.com/Fey142/My-Orchard/blob/0.6.0/Catalog/sources.tsv).
+The **Rootstock** field is available for **50 fruit types**. The catalog documents **359 species and rootstock combinations**, including propagation options and trial selections. Suggestions depend on the species. Check compatibility with your cultivar before grafting. See the [catalog guide](https://github.com/Fey142/My-Orchard/blob/0.7.0/Catalog/Instructions.txt) and [sources](https://github.com/Fey142/My-Orchard/blob/0.7.0/Catalog/sources.tsv).
 
 ### Manage your own suggestions
 
@@ -49,27 +76,33 @@ To remove a typo, click the **trash icon** beside the suggestion or highlight it
 
 ## Harvest Overview
 
-[![Group everything with three cultivars ripening on 16 September and two plants without dates](https://raw.githubusercontent.com/Fey142/My-Orchard/c727902e025e9be3c8e779b35bbcc3d191077408/docs/screenshots/harvest-overview.png)](https://raw.githubusercontent.com/Fey142/My-Orchard/c727902e025e9be3c8e779b35bbcc3d191077408/docs/screenshots/harvest-overview.png)
+[![Group everything with three cultivars ripening on 16 September and two plants without dates](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/harvest-overview.png)](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/harvest-overview.png)
 
 *On 16 September, Zlati delišes, Conference and Rdeči delišes overlap. The gap before Ontario in October has no recorded ripening period.*
 
-Under **No ripening date**, click **Edit** beside a plant. Open **Ripening period** and pick 13 July to mark 13–19 July. Select 26 July to extend the range, confirm and save. Periods repeat annually, can cross New Year and can last up to 100 days. Enter your own observations for each plant.
+The counter shows how many active plants have a saved ripening period. Under **No ripening date**, click **Edit** beside a plant. Open **Ripening period** and pick 13 July to mark 13–19 July. Select 26 July to extend the range, confirm and save. Periods repeat annually, can cross New Year and can last up to 100 days. Enter your own observations for each plant.
 
 | View | How to use it |
 | --- | --- |
 | **Individual plants** | Compare varieties and locations in ripening order. Hover over a bar for details. |
 | **Group by species** | Collapse a species to see its combined periods or expand it to edit individual plants. |
-| **Group everything** | Hover over the timeline to see what ripens together. Click to pin a day and use the left and right arrow keys to move. |
+| **Group everything** | See every recorded period on a single timeline and identify gaps between harvests. |
+
+In **all three views**, move the crosshair along the timeline to read the date and see the plants ripening that day. Click once to pin the date and list. Click another date or press **Left** or **Right** to move one day at a time. Click the pinned day again or press **Esc** to release it.
 
 Green marks recorded periods. Dark green marks overlapping named varieties in grouped views. Blank days stay visible. My Orchard remembers the view, expanded groups and pinned date.
 
 ## Orchard Map
 
-Search for a town or coordinates. Zoom with the wheel, drag to pan and use **Fit to view** to see your plants. Click a fruit marker to open its record.
+Search for a town or coordinates. Zoom with the wheel, drag to pan and use **Fit to view** to see your active plants. Click a fruit marker to open its record.
 
 To position a plant, click the pin beside **Location** in the form, select the trunk position, choose **Confirm location** and save. **Cancel** keeps the previous position. You can also click an empty spot on the map and choose **Add tree here**. A written location such as “North row” stays separate from the coordinates.
 
 Place search runs locally. Online imagery requires an internet connection and shares your IP address and the visible area with imagery providers. No API key is required. Detailed coverage varies by region and includes GURS in Slovenia. **Open in Google Satellite** sends the selected point or map center to Google when you click it.
+
+[![Orchard Map with ten plants on an illustrative local test plot](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/orchard-map.png)](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/orchard-map.png)
+
+*The screenshot uses a synthetic GeoTIFF to demonstrate the local map viewer. The Windows ZIP does not contain this plot or any private imagery.*
 
 ## Reference books
 
@@ -81,10 +114,12 @@ Click the **book icon** to open **References**. The Windows ZIP includes six edi
 
 ## Backups and upgrades
 
-1. In the old app, click the disk icon and choose **Backups → Export backup**. Keep the ZIP on a separate drive. It includes your plant records, personal descriptions, saved suggestions and personal photos.
+1. In the old app, click the disk icon and choose **Backups → Export backup**. Keep the ZIP on a separate drive. It includes active and archived records, personal descriptions, saved suggestions and personal photos.
 2. Extract the new version into a **separate writable folder**. Open it and choose **Backups → Restore backup**. Confirm only after checking the destination. Restoring replaces the destination orchard.
 3. Check your plants and photos before removing the old folder. If the destination already contained plants, look in **Data** for a safety ZIP beginning with **Before restore**.
 
+Records from before 0.7.0 open as active. Use 0.7.0 or later to restore a backup that contains archived plants. Your palette, language, sort order and pinned harvest date are local settings outside the backup.
+
 The journal lives in `Data/orchard.json` and personal photos in `Data/Photos` beside the executable. Keep separate copies of any manually edited catalog files, local map and settings.
 
-[Project home](https://github.com/Fey142/My-Orchard) · [Release history](https://github.com/Fey142/My-Orchard/blob/0.6.0/CHANGELOG.md) · [Report an issue](https://github.com/Fey142/My-Orchard/issues/new/choose) · [Contribute](https://github.com/Fey142/My-Orchard/blob/0.6.0/CONTRIBUTING.md) · [Roadmap](https://github.com/Fey142/My-Orchard/blob/main/ROADMAP.md)
+[Project home](https://github.com/Fey142/My-Orchard) · [Release history](https://github.com/Fey142/My-Orchard/blob/0.7.0/CHANGELOG.md) · [Report an issue](https://github.com/Fey142/My-Orchard/issues/new/choose) · [Contribute](https://github.com/Fey142/My-Orchard/blob/0.7.0/CONTRIBUTING.md) · [Roadmap](https://github.com/Fey142/My-Orchard/blob/main/ROADMAP.md)
