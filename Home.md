@@ -1,8 +1,8 @@
-## My Orchard 0.8.1 for Windows 11
+## My Orchard 0.8.2 for Windows 11
 
 My Orchard is a free, portable journal for home growers. Record what you planted, explore regional cultivars and see when fruit ripens across your orchard. Your journal, photos and reference books work offline without an account.
 
-**[Download the Windows ZIP](https://github.com/Fey142/My-Orchard/releases/download/0.8.1/My-Orchard-0.8.1-Windows.zip)** · [SHA-256 checksum](https://github.com/Fey142/My-Orchard/releases/download/0.8.1/SHA256SUMS.txt) · [Release notes](https://github.com/Fey142/My-Orchard/releases/tag/0.8.1) · [User guide](https://github.com/Fey142/My-Orchard/blob/0.8.1/Instructions.txt)
+**[Download the Windows ZIP](https://github.com/Fey142/My-Orchard/releases/download/0.8.2/My-Orchard-0.8.2-Windows.zip)** · [SHA-256 checksum](https://github.com/Fey142/My-Orchard/releases/download/0.8.2/SHA256SUMS.txt) · [Release notes](https://github.com/Fey142/My-Orchard/releases/tag/0.8.2) · [User guide](https://github.com/Fey142/My-Orchard/blob/0.8.2/Instructions.txt)
 
 [![Beličnik apple in Plants with a planting date, ripening period, location, M9 rootstock and separate cultivar photo](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/tree-details.png)](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/tree-details.png)
 
@@ -10,11 +10,11 @@ My Orchard is a free, portable journal for home growers. Record what you planted
 
 [Getting started](#getting-started) · [Plant cards](#plant-cards) · [Plant archive](#plant-archive) · [Cultivars and rootstocks](#cultivars-and-rootstocks) · [Calendar](#calendar) · [Location](#location) · [Reference books](#reference-books) · [Backups and upgrades](#backups-and-upgrades)
 
-**New in 0.8.1** · Save named map bookmarks and return to their center and zoom. Search using decimal GPS, DMS or D96/TM coordinates. Bookmarks are included in ZIP backups.
+**New in 0.8.2** · Automatic and manual GitHub update checks in Settings. Verified updates preserve local journal data. Empty plant lists show their own status-specific messages.
 
 ## Getting started
 
-1. Download **My-Orchard-0.8.1-Windows.zip** and choose **Extract All**. Use a writable folder on x64 Windows 11 with .NET Framework 4.8 or 4.8.1. The executable is unsigned. If you already have a journal, follow [Backups and upgrades](#backups-and-upgrades) first.
+1. Download **My-Orchard-0.8.2-Windows.zip** and choose **Extract All**. Use a writable folder on x64 Windows 11 with .NET Framework 4.8 or 4.8.1. The executable is unsigned. If you already have a journal, follow [Backups and upgrades](#backups-and-upgrades) first.
 2. Open **My Orchard.exe**. Keep both DLLs and the **Catalog** and **references** folders beside it.
 3. Open the gear icon for **Settings**. Under **Language**, choose **English**, **Slovenščina** or **Deutsch**. Under **Color Palette**, choose **Daylight Blaze**, **Mossy Midnight** or **Charcoal Grove**. The app remembers both choices.
 4. In **Plants**, click **+ Add plant** beside the plant count. Only **Fruit species** is required. Try **Apple**, then type `Belicnik` in **Variety** and choose **Beličnik**.
@@ -32,7 +32,7 @@ Select a plant to see its recorded planting date, ripening period, location and 
 - **Edit a description.** In the form, click the **pencil beside Variety details**. Start with the reference summary or your previous text. Click the pencil again to preview your changes, then save. Your description belongs to that plant and keeps its original language. Clear the text and save to restore the catalog summary.
 - **Keep personal photos and notes.** Select **+** beside **Photos** on an active card. The gallery expands when you add a photo. To remove one, click its red ×. You have five seconds to click **Undo** and restore it to its original position. **Notes** stays separate from the variety description.
 
-All 74 species have [AI-generated header illustrations](https://github.com/Fey142/My-Orchard/blob/0.8.1/Catalog/species-photos.tsv). Where available, a separate **Cultivar photo** shows the identified variety. The Beličnik photograph above is from the National Fruit Collection, Brogdale, © Crown copyright, under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/). See the [photo register](https://github.com/Fey142/My-Orchard/blob/0.8.1/Catalog/variety-photos.tsv) for credits and sources.
+All 74 species have [AI-generated header illustrations](https://github.com/Fey142/My-Orchard/blob/0.8.2/Catalog/species-photos.tsv). Where available, a separate **Cultivar photo** shows the identified variety. The Beličnik photograph above is from the National Fruit Collection, Brogdale, © Crown copyright, under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/). See the [photo register](https://github.com/Fey142/My-Orchard/blob/0.8.2/Catalog/variety-photos.tsv) for credits and sources.
 
 ## Plant archive
 
@@ -66,7 +66,7 @@ The catalog covers **74 fruit types** in five groups. Search by part of a name, 
 | You do not know the rootstock | Choose **Unknown** or leave the field blank. |
 | A name is missing from the list | Type it, press **Esc** to keep your text and save the plant. |
 
-The **Rootstock** field is available for **50 fruit types**. The catalog documents **359 species and rootstock combinations**, including propagation options and trial selections. Suggestions depend on the species. Check compatibility with your cultivar before grafting. See the [catalog guide](https://github.com/Fey142/My-Orchard/blob/0.8.1/Catalog/Instructions.txt) and [sources](https://github.com/Fey142/My-Orchard/blob/0.8.1/Catalog/sources.tsv).
+The **Rootstock** field is available for **50 fruit types**. The catalog documents **359 species and rootstock combinations**, including propagation options and trial selections. Suggestions depend on the species. Check compatibility with your cultivar before grafting. See the [catalog guide](https://github.com/Fey142/My-Orchard/blob/0.8.2/Catalog/Instructions.txt) and [sources](https://github.com/Fey142/My-Orchard/blob/0.8.2/Catalog/sources.tsv).
 
 ### Manage your own suggestions
 
@@ -104,7 +104,7 @@ Choose **Bookmarks** to save the current map center and zoom under a name. Selec
 
 Enter GPS latitude followed by longitude in decimal degrees, DMS (degrees, minutes and seconds), or D96/TM easting followed by northing. Invalid coordinates leave the map in place.
 
-To position a plant, click the pin beside **Location** in the form, select the trunk position, choose **Confirm location** and save. **Cancel** keeps the previous position. You can also click an empty spot on the map and choose **Add tree here**. A written location such as “North row” stays separate from the coordinates.
+To position a plant, click the pin beside **Location** in the form, select the trunk position, choose **Confirm location** and save. **Cancel** keeps the previous position. You can also click an empty spot on the map and choose **Add plant here**. A written location such as “North row” stays separate from the coordinates.
 
 Place search runs locally. Online imagery requires an internet connection and shares your IP address and the visible area with imagery providers. No API key is required. Detailed coverage varies by region and includes GURS in Slovenia. **Open in Google Satellite** sends the selected point or map center to Google when you click it.
 
@@ -130,6 +130,10 @@ Click the **book icon** to open **References**. The Windows ZIP includes six edi
 
 ## Backups and upgrades
 
+**From 0.8.2 onward:** The gear icon displays a green arrow when there is a new stable release. Open **Settings → Updates**, select **Check now**, then **Update now**. Review the release notes and confirm. The updater verifies SHA-256, exports a journal backup, replaces only distribution files and restarts the app. Keep separate backups of custom catalog files. Developer source checkouts cannot install updates.
+
+**From 0.8.1 or earlier:**
+
 1. In the old app, click the disk icon and choose **Backups → Export backup**. Keep the ZIP on a separate drive. It includes active and archived records, personal descriptions, saved suggestions, personal photos and map bookmarks.
 2. Extract the new version into a **separate writable folder**. Open it and choose **Backups → Restore backup**. Confirm only after checking the destination. Restoring replaces the destination orchard and bookmarks; older backups without bookmarks restore an empty bookmark list.
 3. Check your plants and photos before removing the old folder. If the destination already contained plants, look in **Data** for a safety ZIP beginning with **Before restore**.
@@ -138,4 +142,4 @@ Records from before 0.7.0 open as active. Use 0.7.0 or later to restore a backup
 
 The journal lives in `Data/orchard.json` and personal photos in `Data/Photos` beside the executable. Keep separate copies of any manually edited catalog files, local map and settings.
 
-[Project home](https://github.com/Fey142/My-Orchard) · [Release history](https://github.com/Fey142/My-Orchard/blob/0.8.1/CHANGELOG.md) · [Report an issue](https://github.com/Fey142/My-Orchard/issues/new/choose) · [Contribute](https://github.com/Fey142/My-Orchard/blob/0.8.1/CONTRIBUTING.md) · [Roadmap](https://github.com/Fey142/My-Orchard/blob/main/ROADMAP.md)
+[Project home](https://github.com/Fey142/My-Orchard) · [Release history](https://github.com/Fey142/My-Orchard/blob/0.8.2/CHANGELOG.md) · [Report an issue](https://github.com/Fey142/My-Orchard/issues/new/choose) · [Contribute](https://github.com/Fey142/My-Orchard/blob/0.8.2/CONTRIBUTING.md) · [Roadmap](https://github.com/Fey142/My-Orchard/blob/main/ROADMAP.md)
