@@ -1,8 +1,8 @@
-## My Orchard 0.8.2 for Windows 11
+## My Orchard 0.8.3 for Windows 11
 
 My Orchard is a free, portable journal for home growers. Record what you planted, explore regional cultivars and see when fruit ripens across your orchard. Your journal, photos and reference books work offline without an account.
 
-**[Download the Windows ZIP](https://github.com/Fey142/My-Orchard/releases/download/0.8.2/My-Orchard-0.8.2-Windows.zip)** · [SHA-256 checksum](https://github.com/Fey142/My-Orchard/releases/download/0.8.2/SHA256SUMS.txt) · [Release notes](https://github.com/Fey142/My-Orchard/releases/tag/0.8.2) · [User guide](https://github.com/Fey142/My-Orchard/blob/0.8.2/Instructions.txt)
+**[Download the Windows ZIP](https://github.com/Fey142/My-Orchard/releases/download/0.8.3/My-Orchard-0.8.3-Windows.zip)** · [SHA-256 checksum](https://github.com/Fey142/My-Orchard/releases/download/0.8.3/SHA256SUMS.txt) · [Release notes](https://github.com/Fey142/My-Orchard/releases/tag/0.8.3) · [User guide](https://github.com/Fey142/My-Orchard/blob/0.8.3/Instructions.txt)
 
 [![Beličnik apple in Plants with a planting date, ripening period, location, M9 rootstock and separate cultivar photo](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/tree-details.png)](https://raw.githubusercontent.com/Fey142/My-Orchard/0.7.0/docs/screenshots/tree-details.png)
 
@@ -10,11 +10,11 @@ My Orchard is a free, portable journal for home growers. Record what you planted
 
 [Getting started](#getting-started) · [Plant cards](#plant-cards) · [Plant archive](#plant-archive) · [Cultivars and rootstocks](#cultivars-and-rootstocks) · [Calendar](#calendar) · [Location](#location) · [Reference books](#reference-books) · [Backups and upgrades](#backups-and-upgrades)
 
-**New in 0.8.2** · Automatic and manual GitHub update checks in Settings. Verified updates preserve local journal data. Empty plant lists show their own status-specific messages.
+**New in 0.8.3** · A more visible red update indicator, smaller verified update ZIPs when compatible, download progress and transfer speed, and concise release changes.
 
 ## Getting started
 
-1. Download **My-Orchard-0.8.2-Windows.zip** and choose **Extract All**. Use a writable folder on x64 Windows 11 with .NET Framework 4.8 or 4.8.1. The executable is unsigned. If you already have a journal, follow [Backups and upgrades](#backups-and-upgrades) first.
+1. Download **My-Orchard-0.8.3-Windows.zip** and choose **Extract All**. Use a writable folder on x64 Windows 11 with .NET Framework 4.8 or 4.8.1. The executable is unsigned. If you already have a journal, follow [Backups and upgrades](#backups-and-upgrades) first.
 2. Open **My Orchard.exe**. Keep both DLLs and the **Catalog** and **references** folders beside it.
 3. Open the gear icon for **Settings**. Under **Language**, choose **English**, **Slovenščina** or **Deutsch**. Under **Color Palette**, choose **Daylight Blaze**, **Mossy Midnight** or **Charcoal Grove**. The app remembers both choices.
 4. In **Plants**, click **+ Add plant** beside the plant count. Only **Fruit species** is required. Try **Apple**, then type `Belicnik` in **Variety** and choose **Beličnik**.
@@ -32,7 +32,7 @@ Select a plant to see its recorded planting date, ripening period, location and 
 - **Edit a description.** In the form, click the **pencil beside Variety details**. Start with the reference summary or your previous text. Click the pencil again to preview your changes, then save. Your description belongs to that plant and keeps its original language. Clear the text and save to restore the catalog summary.
 - **Keep personal photos and notes.** Select **+** beside **Photos** on an active card. The gallery expands when you add a photo. To remove one, click its red ×. You have five seconds to click **Undo** and restore it to its original position. **Notes** stays separate from the variety description.
 
-All 74 species have [AI-generated header illustrations](https://github.com/Fey142/My-Orchard/blob/0.8.2/Catalog/species-photos.tsv). Where available, a separate **Cultivar photo** shows the identified variety. The Beličnik photograph above is from the National Fruit Collection, Brogdale, © Crown copyright, under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/). See the [photo register](https://github.com/Fey142/My-Orchard/blob/0.8.2/Catalog/variety-photos.tsv) for credits and sources.
+All 74 species have [AI-generated header illustrations](https://github.com/Fey142/My-Orchard/blob/0.8.3/Catalog/species-photos.tsv). Where available, a separate **Cultivar photo** shows the identified variety. The Beličnik photograph above is from the National Fruit Collection, Brogdale, © Crown copyright, under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/). See the [photo register](https://github.com/Fey142/My-Orchard/blob/0.8.3/Catalog/variety-photos.tsv) for credits and sources.
 
 ## Plant archive
 
@@ -66,7 +66,7 @@ The catalog covers **74 fruit types** in five groups. Search by part of a name, 
 | You do not know the rootstock | Choose **Unknown** or leave the field blank. |
 | A name is missing from the list | Type it, press **Esc** to keep your text and save the plant. |
 
-The **Rootstock** field is available for **50 fruit types**. The catalog documents **359 species and rootstock combinations**, including propagation options and trial selections. Suggestions depend on the species. Check compatibility with your cultivar before grafting. See the [catalog guide](https://github.com/Fey142/My-Orchard/blob/0.8.2/Catalog/Instructions.txt) and [sources](https://github.com/Fey142/My-Orchard/blob/0.8.2/Catalog/sources.tsv).
+The **Rootstock** field is available for **50 fruit types**. The catalog documents **359 species and rootstock combinations**, including propagation options and trial selections. Suggestions depend on the species. Check compatibility with your cultivar before grafting. See the [catalog guide](https://github.com/Fey142/My-Orchard/blob/0.8.3/Catalog/Instructions.txt) and [sources](https://github.com/Fey142/My-Orchard/blob/0.8.3/Catalog/sources.tsv).
 
 ### Manage your own suggestions
 
@@ -130,7 +130,7 @@ Click the **book icon** to open **References**. The Windows ZIP includes six edi
 
 ## Backups and upgrades
 
-**From 0.8.2 onward:** The gear icon displays a green arrow when there is a new stable release. Open **Settings → Updates**, select **Check now**, then **Update now**. Review the release notes and confirm. The updater verifies SHA-256, exports a journal backup, replaces only distribution files and restarts the app. Keep separate backups of custom catalog files. Developer source checkouts cannot install updates.
+**From 0.8.2 onward:** The gear icon displays a circled red arrow in 0.8.3 and later when there is a new stable release. Open **Settings → Updates**, select **Check now**, then **Update now**. Review the release notes and confirm. The updater verifies SHA-256, exports a journal backup, replaces only distribution files and restarts the app. From 0.8.3 it prefers a smaller ZIP when compatible with the installed version, otherwise it downloads the full package. Keep separate backups of custom catalog files. Developer source checkouts cannot install updates.
 
 **From 0.8.1 or earlier:**
 
@@ -142,4 +142,4 @@ Records from before 0.7.0 open as active. Use 0.7.0 or later to restore a backup
 
 The journal lives in `Data/orchard.json` and personal photos in `Data/Photos` beside the executable. Keep separate copies of any manually edited catalog files, local map and settings.
 
-[Project home](https://github.com/Fey142/My-Orchard) · [Release history](https://github.com/Fey142/My-Orchard/blob/0.8.2/CHANGELOG.md) · [Report an issue](https://github.com/Fey142/My-Orchard/issues/new/choose) · [Contribute](https://github.com/Fey142/My-Orchard/blob/0.8.2/CONTRIBUTING.md) · [Roadmap](https://github.com/Fey142/My-Orchard/blob/main/ROADMAP.md)
+[Project home](https://github.com/Fey142/My-Orchard) · [Release history](https://github.com/Fey142/My-Orchard/blob/0.8.3/CHANGELOG.md) · [Report an issue](https://github.com/Fey142/My-Orchard/issues/new/choose) · [Contribute](https://github.com/Fey142/My-Orchard/blob/0.8.3/CONTRIBUTING.md) · [Roadmap](https://github.com/Fey142/My-Orchard/blob/main/ROADMAP.md)
