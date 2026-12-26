@@ -1,28 +1,28 @@
-## My Garden Planner 0.9.0 for Windows 11
+## My Garden Planner 0.9.2 for Windows 11
 
 My Garden Planner (formerly My Orchard) is a free, portable journal for home growers. Record what you planted, explore regional cultivars and see when fruit ripens across your orchard. Your journal, photos and reference books work offline without an account.
 
-**[Download the Windows ZIP](https://github.com/Fey142/My-Garden-Planner/releases/download/0.9.0/My-Garden-Planner-0.9.0-Windows.zip)** · [SHA-256 checksum](https://github.com/Fey142/My-Garden-Planner/releases/download/0.9.0/SHA256SUMS.txt) · [Release notes](https://github.com/Fey142/My-Garden-Planner/releases/tag/0.9.0) · [User guide](https://github.com/Fey142/My-Garden-Planner/blob/0.9.0/Instructions.txt)
+**[Download the Windows ZIP](https://github.com/Fey142/My-Garden-Planner/releases/download/0.9.2/My-Garden-Planner-0.9.2-Windows.zip)** · [SHA-256 checksum](https://github.com/Fey142/My-Garden-Planner/releases/download/0.9.2/SHA256SUMS.txt) · [Release notes](https://github.com/Fey142/My-Garden-Planner/releases/tag/0.9.2) · [User guide](https://github.com/Fey142/My-Garden-Planner/blob/0.9.2/Instructions.txt)
 
-[![Beličnik apple in Plants with a planting date, ripening period, location, M9 rootstock and separate cultivar photo](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.7.0/docs/screenshots/tree-details.png)](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.7.0/docs/screenshots/tree-details.png)
+[![Gala apple in Plants with a planting date, ripening period, location, M9 rootstock and separate cultivar photo](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.9.2/docs/screenshots/tree-details.png)](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.9.2/docs/screenshots/tree-details.png)
 
-*Plants in 0.7.0. The header illustrates the species. The photograph below the description shows the selected cultivar. All screenshots use fictional plant records. In the current release, the version number appears beside My Garden Planner in the top bar.*
+*Plants in 0.9.2 using the Charcoal Grove theme. The header illustrates the species. The photograph below the description shows the selected cultivar. All screenshots use fictional plant records. In the current release, the version number appears beside My Garden Planner in the top bar.*
 
 [Getting started](#getting-started) · [Plant cards](#plant-cards) · [Plant archive](#plant-archive) · [Cultivars and rootstocks](#cultivars-and-rootstocks) · [Calendar](#calendar) · [Location](#location) · [Reference books](#reference-books) · [Backups and upgrades](#backups-and-upgrades)
 
-**New in 0.9.0**: My Orchard becomes My Garden Planner with a new garden-themed icon, updated multilingual branding, and compatible journals and backups.
+**New in 0.9.2**: 106 fruit choices, dedicated illustrations and icons, 2,670 attributed Pomology profiles, 189 grape cultivars and use filters, Slovenian vine selection with regional notes, localized reproductive indicators, live suggestions, and clearer update notifications.
 
 ## Getting started
 
-1. Download **My-Garden-Planner-0.9.0-Windows.zip** and choose **Extract All**. Use a writable folder on x64 Windows 11 with .NET Framework 4.8 or 4.8.1. The executable is unsigned. If you already have a journal, follow [Backups and upgrades](#backups-and-upgrades) first.
+1. Download **My-Garden-Planner-0.9.2-Windows.zip** and choose **Extract All**. Use a writable folder on x64 Windows 11 with .NET Framework 4.8 or 4.8.1. The executable is unsigned. If you already have a journal, follow [Backups and upgrades](#backups-and-upgrades) first.
 2. Open **My Garden Planner.exe**. Keep the **Catalog** and **references** folders beside it. On first startup, My Garden Planner moves the asset pack and WebView2 DLLs to Data; leave these files there.
 3. Open the gear icon for **Settings**. Under **Language**, choose **English**, **Slovenščina** or **Deutsch**. Under **Color Palette**, choose **Daylight Blaze**, **Mossy Midnight** or **Charcoal Grove**. The app remembers both choices.
-4. In **Plants**, click **+ Add plant** beside the plant count. Only **Fruit species** is required. Try **Apple**, then type `Belicnik` in **Variety** and choose **Beličnik**.
+4. In **Plants**, click **+ Add plant** beside the plant count. Only **Fruit species** is required. Try **Apple**, then type `Gal` in **Variety** and choose **Gala**.
 5. Choose **Planned** or **Planted**. Enter as much of the planting date as you know, such as **2023**, **Nov 2023** or **15 Nov 2023**. Click **Save plant**.
 
 If no plants are planned, open **Plants → Planned** and select **Add plants**. The form opens with **Planned** already selected.
 
-[![Add plant with a planned Conference pear](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.7.0/docs/screenshots/add-tree.png)](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.7.0/docs/screenshots/add-tree.png)
+[![Add plant with a planned Crimson Seedless grapevine and grape-use selector](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.9.2/docs/screenshots/add-tree.png)](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.9.2/docs/screenshots/add-tree.png)
 
 ## Plant cards
 
@@ -32,7 +32,7 @@ Select a plant to see its recorded planting date, ripening period, location and 
 - **Edit a description.** In the form, click the **pencil beside Variety details**. Start with the reference summary or your previous text. Click the pencil again to preview your changes, then save. Your description belongs to that plant and keeps its original language. Clear the text and save to restore the catalog summary.
 - **Keep personal photos and notes.** Select **+** beside **Photos** on an active card. The gallery expands when you add a photo. To remove one, click its red ×. You have five seconds to click **Undo** and restore it to its original position. **Notes** stays separate from the variety description.
 
-All 75 species have [AI-generated header illustrations](https://github.com/Fey142/My-Garden-Planner/blob/0.9.0/Catalog/species-photos.tsv). Where available, a separate **Cultivar photo** shows the identified variety. The Beličnik photograph above is from the National Fruit Collection, Brogdale, © Crown copyright, under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/). See the [photo register](https://github.com/Fey142/My-Garden-Planner/blob/0.9.0/Catalog/variety-photos.tsv) for credits and sources.
+All 106 catalog species have [AI-generated header illustrations](https://github.com/Fey142/My-Garden-Planner/blob/0.9.2/Catalog/species-photos.tsv). Where available, a separate **Cultivar photo** shows the identified variety. The Gala photograph above is from the National Fruit Collection, Brogdale, © Crown copyright, under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). See the [photo register](https://github.com/Fey142/My-Garden-Planner/blob/0.9.2/Catalog/variety-photos.tsv) for credits and sources.
 
 ## Plant archive
 
@@ -42,7 +42,7 @@ Use the archive when you want to keep the history of a plant that has died, move
 2. Enter a reason in your own words or leave it blank. Select **Archive plant**. The app records the local date automatically and displays it as DD-MM-YYYY.
 3. Choose **Archived** to find the record again. The card keeps the original status, planting date, location, coordinates, ripening period, notes and photos. The reason remains in the language you used.
 
-[![Archived blueberry with date and reason, restore arrows and shredder](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.7.0/docs/screenshots/archived.png)](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.7.0/docs/screenshots/archived.png)
+[![Archived blueberry with date and reason, restore arrows and shredder](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.9.2/docs/screenshots/archived.png)](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.9.2/docs/screenshots/archived.png)
 
 The **All** filter, active counts, Location and Calendar exclude archived records. A backup includes both active and archived plants.
 
@@ -57,7 +57,7 @@ Permanent deletion cannot be undone. If you may want the record later, archive i
 
 ## Cultivars and rootstocks
 
-The catalog covers **75 fruit types** in five groups. Search by part of a name, with or without accents, or by a documented synonym. For example, searching for **Cigančica** under **Apple** finds **Rdeči jesenski kalvil**. Press **Alt+Down** to browse, use the arrow keys to highlight a suggestion and press **Enter** to select it.
+The catalog covers **106 fruit choices** in five groups. Search by part of a name, with or without accents, or by a documented synonym. For example, typing `Granny` under **Apple** finds **Granny Smith**. Press **Alt+Down** to browse, use the arrow keys to highlight a suggestion and press **Enter** to select it.
 
 | What you know | What to choose |
 | --- | --- |
@@ -66,9 +66,15 @@ The catalog covers **75 fruit types** in five groups. Search by part of a name, 
 | You do not know the rootstock | Choose **Unknown** or leave the field blank. |
 | A name is missing from the list | Type it, press **Esc** to keep your text and save the plant. |
 
-The **Rootstock** field is available for **50 fruit types**. The catalog documents **359 species and rootstock combinations**, including propagation options and trial selections. Suggestions depend on the species. Check compatibility with your cultivar before grafting. See the [catalog guide](https://github.com/Fey142/My-Garden-Planner/blob/0.9.0/Catalog/Instructions.txt) and [sources](https://github.com/Fey142/My-Garden-Planner/blob/0.9.0/Catalog/sources.tsv).
+The **Rootstock** field is available for **71 fruit choices**. The catalog documents **389 species and rootstock combinations**, including propagation options and trial selections. Suggestions depend on the species. Check compatibility with your cultivar before grafting. See the [catalog guide](https://github.com/Fey142/My-Garden-Planner/blob/0.9.2/Catalog/Instructions.txt) and [sources](https://github.com/Fey142/My-Garden-Planner/blob/0.9.2/Catalog/sources.tsv).
 
-The expanded catalog includes 2,635 distinct offline summaries, including 29 kiwiberry, 33 jujube, 11 Japanese quince, 15 autumn olive and 42 Cornelian cherry cultivar and selection entries. The Slovenian names Bavarski kivi and Rumeni dren replace the former labels, which remain searchable.
+The expanded catalog includes 5,388 translated offline summaries and a [separately attributed Pomology overlay](https://github.com/Fey142/My-Garden-Planner/blob/0.9.2/Catalog/pomology.tsv) covering 2,670 public profiles. The Slovenian names Bavarski kivi and Rumeni dren replace the former labels, which remain searchable. The species and cultivar dropdowns open and filter while you type.
+
+### Grapevine and pollination
+
+Grapevine has 189 distinct cultivar choices: 92 table-only, 86 wine-only and 11 for both purposes. Choose All, Table, Wine or Both beside Variety, and use names or verified aliases when searching. For example, type `Crimson` to find **Crimson Seedless**. All 60 varieties in the [Slovenian vine selection, Appendix 2](https://pisrs.si/api/datoteke/integracije/358406863) show recommended and permitted regions in their details.
+
+A blue male symbol, rose female symbol or combined symbol appears for documented flower types. A question mark indicates uncertainty; P marks independently documented parthenocarpy. These indicators describe the cultivar, not a guarantee of fruit set. Use the source links to check requirements.
 
 ### Manage your own suggestions
 
@@ -78,9 +84,9 @@ To remove a typo, click the **trash icon** beside the suggestion or highlight it
 
 ## Calendar
 
-[![Group everything with three cultivars ripening on 16 September and two plants without dates](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.7.0/docs/screenshots/harvest-overview.png)](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.7.0/docs/screenshots/harvest-overview.png)
+[![Group everything showing the combined ripening periods of eleven fictional plants](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.9.2/docs/screenshots/harvest-overview.png)](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.9.2/docs/screenshots/harvest-overview.png)
 
-*On 16 September, Zlati delišes, Conference and Rdeči delišes overlap. The gap before Ontario in October has no recorded ripening period.*
+*The sample orchard shows combined planted and planned ripening periods, including an autumn gap. The highlighted date, 12 July, shows Kordia and Cumberland.*
 
 Documented non-fruiting male cultivars display Pollinator, cannot select ripening dates and are excluded from all calendar views and counts. The counter shows how many eligible active plants have a saved ripening period. Under **No ripening date**, click **Edit** beside a plant. Open **Ripening period** and pick 13 July to mark 13–19 July. Select 26 July to extend the range, confirm and save. Periods repeat annually, can cross New Year and can last up to 100 days. Enter your own observations for each plant.
 
@@ -110,9 +116,9 @@ To position a plant, click the pin beside **Location** in the form, select the t
 
 Place search runs locally. Online imagery requires an internet connection and shares your IP address and the visible area with imagery providers. No API key is required. Detailed coverage varies by region and includes GURS in Slovenia. **Open in Google Satellite** sends the selected point or map center to Google when you click it.
 
-[![Location with ten plants on an illustrative local test plot](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.7.0/docs/screenshots/orchard-map.png)](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.7.0/docs/screenshots/orchard-map.png)
+[![Location with eleven plants on an illustrative local test plot](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.9.2/docs/screenshots/orchard-map.png)](https://raw.githubusercontent.com/Fey142/My-Garden-Planner/0.9.2/docs/screenshots/orchard-map.png)
 
-*The screenshot uses a synthetic GeoTIFF to demonstrate the local map viewer. The Windows ZIP does not contain this plot or any private imagery.*
+*The screenshot uses a synthetic GeoTIFF to demonstrate the local map viewer; it is not GURS aerial imagery despite the standard local-map footer. The Windows ZIP does not contain this plot or any private imagery.*
 
 ### Aerial imagery in Slovenia
 
@@ -134,16 +140,16 @@ Click the **book icon** to open **References**. The Windows ZIP includes six edi
 
 **Repository migration:** The project is now hosted at Fey142/My-Garden-Planner. Older links redirect to the new repository, but versions through 0.9.0 validate download URLs against the original repository name. If an automatic download fails, export a backup, download the latest Windows ZIP from the new repository, extract it to a separate writable folder and restore the backup. Check your plants, photos and bookmarks before retiring the old installation.
 
-**From 0.8.3 onward:** The gear icon displays a circled red arrow in 0.8.3 and later when there is a new stable release. Open **Settings → Updates**, select **Check now**, then **Update now**. Review the release notes and confirm. The updater verifies SHA-256, exports a journal backup, replaces only distribution files and restarts the app. From 0.8.3 it prefers a smaller ZIP when compatible with the installed version, otherwise it downloads the full package. Keep separate backups of custom catalog files. Developer source checkouts cannot install updates.
+**From 0.9.1 onward:** In 0.9.2 a small red dot appears on Settings and beside Updates when a stable release is available. Open **Settings → Updates**, click the circular refresh arrow, then **Update now**. Review the release notes and confirm. The updater verifies SHA-256, exports a journal backup, replaces only distribution files and restarts the app. From 0.8.3 it prefers a smaller ZIP when compatible with the installed version, otherwise it downloads the full package. Keep separate backups of custom catalog files. Developer source checkouts cannot install updates.
 
-**From 0.8.2 or earlier:**
+**Manual upgrade or recovery:**
 
 1. In the old app, click the disk icon and choose **Backups → Export backup**. Keep the ZIP on a separate drive. It includes active and archived records, personal descriptions, saved suggestions, personal photos and map bookmarks.
 2. Extract the new version into a **separate writable folder**. Open it and choose **Backups → Restore backup**. Confirm only after checking the destination. Restoring replaces the destination orchard and bookmarks; older backups without bookmarks restore an empty bookmark list.
 3. Check your plants and photos before removing the old folder. If the destination already contained plants, look in **Data** for a safety ZIP beginning with **Before restore**.
 
-Records from before 0.7.0 open as active. Use 0.7.0 or later to restore a backup that contains archived plants. Your palette, language, sort order and calendar preferences are local settings outside the backup.
+Since 0.9.1 a valid backup can be restored even if the current garden has missing or damaged photos: choose whether to save a recovery copy before proceeding. Records from before 0.7.0 open as active. Use 0.7.0 or later to restore a backup that contains archived plants. Your palette, language, sort order and calendar preferences are local settings outside the backup.
 
 The journal lives in `Data/orchard.json` and personal photos in `Data/Photos` beside the executable. Keep separate copies of any manually edited catalog files, local map and settings.
 
-[Project home](https://github.com/Fey142/My-Garden-Planner) · [Release history](https://github.com/Fey142/My-Garden-Planner/blob/0.9.0/CHANGELOG.md) · [Report an issue](https://github.com/Fey142/My-Garden-Planner/issues/new/choose) · [Contribute](https://github.com/Fey142/My-Garden-Planner/blob/0.9.0/CONTRIBUTING.md) · [Roadmap](https://github.com/Fey142/My-Garden-Planner/blob/main/ROADMAP.md)
+[Project home](https://github.com/Fey142/My-Garden-Planner) · [Release history](https://github.com/Fey142/My-Garden-Planner/blob/0.9.2/CHANGELOG.md) · [Report an issue](https://github.com/Fey142/My-Garden-Planner/issues/new/choose) · [Contribute](https://github.com/Fey142/My-Garden-Planner/blob/0.9.2/CONTRIBUTING.md) · [Roadmap](https://github.com/Fey142/My-Garden-Planner/blob/main/ROADMAP.md)
